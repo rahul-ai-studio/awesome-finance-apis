@@ -22,7 +22,6 @@ Stop paying for market data you don't need yet. This list is for developers who 
 - [Alternative \& Sentiment Data](#alternative--sentiment-data)
 - [Market Infrastructure \& Reference Data](#market-infrastructure--reference-data)
 - [Tax \& Compliance](#tax--compliance)
-
 - [Getting Started Quickly](#getting-started-quickly)
 - [Caveats \& Compliance](#caveats--compliance)
 - [Roadmap / Ideas](#roadmap--ideas)
