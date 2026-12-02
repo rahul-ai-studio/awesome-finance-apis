@@ -381,8 +381,7 @@ APIs for instrument identifiers, exchange calendars, symbology, and other refere
   - **Free tier:** Public API with no paid plan required for basic state rate lookups; invoice generator needs no account.
   - **Limitations:** US sales tax only (state and average combined rates); not a filing or remittance product; confirm rates against official state sources before use in production.
 
-
----
+----
 
 ## Getting Started Quickly
 
