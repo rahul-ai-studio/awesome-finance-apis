@@ -382,10 +382,6 @@ APIs for instrument identifiers, exchange calendars, symbology, and other refere
   - **Limitations:** US sales tax only (state and average combined rates); not a filing or remittance product; confirm rates against official state sources before use in production.
 
 
-
-
-
-
 ---
 
 ## Getting Started Quickly
