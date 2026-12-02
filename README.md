@@ -21,6 +21,8 @@ Stop paying for market data you don't need yet. This list is for developers who 
 - [Macro \& Economic Data](#macro--economic-data)
 - [Alternative \& Sentiment Data](#alternative--sentiment-data)
 - [Market Infrastructure \& Reference Data](#market-infrastructure--reference-data)
+- [Tax \& Compliance](#tax--compliance)
+
 - [Getting Started Quickly](#getting-started-quickly)
 - [Caveats \& Compliance](#caveats--compliance)
 - [Roadmap / Ideas](#roadmap--ideas)
@@ -372,6 +374,18 @@ APIs for instrument identifiers, exchange calendars, symbology, and other refere
   - **Best for:** KYC, entity resolution, and counterparty identification.
   - **Free tier:** Completely free; no key required.
   - **Limitations:** LEI data only — no market or financial data.
+
+## Tax & Compliance
+
+- [**Receipt Edit Sales Tax API**](https://receiptedit.com/developers) — Public US state sales-tax rate API, plus a no-signup invoice generator.
+  - **Best for:** Adding US sales-tax rate lookups to checkout, invoicing, or small-business tools.
+  - **Free tier:** Public API with no paid plan required for basic state rate lookups; invoice generator needs no account.
+  - **Limitations:** US sales tax only (state and average combined rates); not a filing or remittance product; confirm rates against official state sources before use in production.
+
+
+
+
+
 
 ---
 
