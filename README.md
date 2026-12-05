@@ -314,6 +314,11 @@ APIs for news feeds, social sentiment, ESG scores, and other non-traditional dat
   - **Free tier:** 100 requests/day; articles up to 1 month old.
   - **Limitations:** Free plan is for development only (not production). Results are delayed by 1 hour on the free tier.
 
+- [**FinHot**](https://finhot.wangdada8208.xyz/en/agent) — Anonymous bilingual REST and MCP API for clustered China and global financial news, hot topics, and daily/weekly/monthly briefs.
+  - **Best for:** Agent-based financial news monitoring and China market intelligence.
+  - **Free tier:** Free anonymous read-only access; no API key or registration.
+  - **Limitations:** News intelligence rather than quote or fundamentals data; commercial redistribution and model training require permission.
+
 - [**Finnhub News & Sentiment**](https://finnhub.io/docs/api/company-news) — Company news, market news, and basic sentiment indicators integrated into the Finnhub API.
   - **Best for:** Combining market data and news in a single API.
   - **Free tier:** Included in Finnhub's free plan (60 calls/min).
