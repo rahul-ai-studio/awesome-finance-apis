@@ -195,6 +195,11 @@ APIs for foreign exchange rates, currency conversion, and cryptocurrency market 
 
 ### Foreign Exchange
 
+- [**AllRatesToday**](https://allratestoday.com/docs/) — Real-time and historical exchange rates for 160+ currencies, plus official rates from 141 central banks and 68 tax and customs authorities (ECB, Federal Reserve H.10, Bank of England, RBI, HMRC).
+  - **Best for:** Invoicing, VAT, customs and accounting work that must use a specific central bank or tax authority rate.
+  - **Free tier:** Free tier with an API key (personal use, latest rates).
+  - **Limitations:** Historical rates and commercial use require a paid plan. Official rates follow each institution's own publication schedule (mostly daily, some weekly or monthly), so they are not intraday.
+
 - [**Exchange Rates API (exchangerate.host / exchangerate-api.com)**](https://exchangerate.host/) — Simple JSON API for historical and current FX rates sourced from ECB and other providers.
   - **Best for:** Currency conversion and historical FX rate lookups.
   - **Free tier:** Varies by provider — exchangerate.host offers free access; exchangerate-api.com offers 1,500 requests/month free.
