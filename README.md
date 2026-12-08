@@ -242,6 +242,11 @@ APIs for foreign exchange rates, currency conversion, and cryptocurrency market 
   - **Free tier:** Free tier with access to asset profiles, metrics, and basic market data.
   - **Limitations:** Time-series and advanced features require a paid plan.
 
+- [**IMBA Wallet Agent API**](https://api-docs.imbawallet.com/agent) — Ed25519 REST API, OpenAPI 3.0.3 spec (`https://imbawallet.com/openapi/agent.json`), and MIT MCP server (`IMBAwallet/agent-mcp`) for prepaid virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and ~20,000 gift cards funded with USDT/TON/BTC.
+  - **Best for:** Programmatic crypto-to-card, eSIM, and gift card issuance for AI agents and B2B apps.
+  - **Free tier:** Public OpenAPI spec, catalog docs, and hosted Streamable HTTP docs MCP (`https://imbawallet.com/mcp/docs`) are completely free with no key required.
+  - **Limitations:** Spend endpoints require prepaid USDT balance and Ed25519 signing; no on-chain withdrawals via agent keys.
+
 ## Derivatives & Options
 
 APIs for options chains, implied volatility, futures data, and derivatives analytics.
