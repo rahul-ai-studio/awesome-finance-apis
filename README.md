@@ -319,6 +319,11 @@ APIs for news feeds, social sentiment, ESG scores, and other non-traditional dat
   - **Free tier:** Included in Finnhub's free plan (60 calls/min).
   - **Limitations:** Sentiment analysis is basic. Deep NLP features are premium.
 
+- [**FundedThisWeek**](https://fundedthisweek.com/data/) — Daily U.S. SEC EDGAR Form D operating startup raises API and Clay-ready CSV feed with pooled fund noise stripped, verified domains, capital deltas, and open ATS roles.
+  - **Best for:** Tracking newly funded U.S. private startups and hiring signals from SEC Form D filings.
+  - **Free tier:** Zero-auth public JSON preview (top 20 raises), CSV preview (top 10 raises), RSS 2.0 feeds, and open-source Python MCP server; full weekly CSV unlocked free by email (CC BY 4.0).
+  - **Limitations:** Public JSON/CSV endpoints return weekly top-N previews rather than the full 30-day archive; SEC officer names and daily email alerts require a paid plan.
+
 - [**GNews API**](https://gnews.io/docs/v4) — News search API with topic and keyword filtering across multiple languages.
   - **Best for:** Multi-language financial news monitoring.
   - **Free tier:** 100 requests/day; 10 articles per search.
