@@ -165,6 +165,11 @@ APIs for stock quotes, historical prices, fundamentals, and ETF data.
   - **Free tier:** Free CSV downloads; no API key required.
   - **Limitations:** No REST API — data is downloaded via URL-constructed CSV links. No real-time data.
 
+- [**AI K-Stock Data**](https://aikstockdata.com) — Free Korean equities data for AI agents via remote MCP (KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures, earnings).
+  - **Best for:** Korean stock research with AI assistants.
+  - **Free tier:** Fully free, no API key. Remote MCP: https://mcp.aikstockdata.com/mcp
+  - **Limitations:** End-of-day confirmed closes (T+1), no intraday streaming.
+
 ## Fixed Income & Credit
 
 APIs for bond prices, yields, credit ratings, and fixed-income analytics.
