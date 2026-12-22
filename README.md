@@ -373,6 +373,11 @@ APIs for instrument identifiers, exchange calendars, symbology, and other refere
   - **Free tier:** Completely free; no key required.
   - **Limitations:** LEI data only — no market or financial data.
 
+- [**VAT Number API**](https://vatnumberapi.com/) — EU VAT number validation over a single JSON request, backed by the official VIES service, with format checks for the UK, Switzerland, Norway and Australia.
+  - **Best for:** KYC and B2B invoicing flows that must confirm a counterparty's VAT registration.
+  - **Free tier:** 20 checks per day per IP, no key and no signup.
+  - **Limitations:** Availability depends on VIES (member states go offline at times, the API returns an explicit unavailable status). Paid plan needed above the free quota.
+
 ---
 
 ## Getting Started Quickly
