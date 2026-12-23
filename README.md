@@ -324,6 +324,11 @@ APIs for news feeds, social sentiment, ESG scores, and other non-traditional dat
   - **Free tier:** 100 requests/day; 10 articles per search.
   - **Limitations:** Low article count per query on free tier. No sentiment scoring built in.
 
+- [**Mooncatcher Wire**](https://www.mooncatcherwire.com/agents/) — Live crypto news wire ranked by market impact, exposed as a free keyless MCP server (`https://www.mooncatcherwire.com/mcp`) and RSS feeds.
+  - **Best for:** Real-time crypto news feeds, market-impact ranking, and AI agent integration without API key setup.
+  - **Free tier:** Free keyless MCP endpoint and public RSS feeds.
+  - **Limitations:** Crypto-focused coverage only; no historical bulk archive API.
+
 - [**Reddit API**](https://www.reddit.com/dev/api/) — Access posts and comments from financial subreddits (r/wallstreetbets, r/investing, etc.).
   - **Best for:** Retail sentiment analysis and meme-stock tracking.
   - **Free tier:** 100 requests/minute with OAuth; free for non-commercial use.
