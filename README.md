@@ -232,6 +232,11 @@ APIs for foreign exchange rates, currency conversion, and cryptocurrency market 
   - **Free tier:** Public market data endpoints are free; no API key needed for read-only data.
   - **Limitations:** Trading endpoints require account and key. Rate limits are IP-based (1,200 requests/minute for most endpoints).
 
+- [**Bitpont**](https://www.bitpont.com/developers/api-reference/) — Aave V3 USDC reserve snapshots include supply APY, available liquidity and the observation block.
+  - **Best for:** Comparing the same lending asset on Base and Ethereum.
+  - **Free tier:** Public reserve queries need no API key. The default budget is 30 request units per minute per client IP.
+  - **Limitations:** Shared quotas also apply. Liquidity is in token base units, so use the returned decimals before comparing balances.
+
 - [**Kraken REST API**](https://docs.kraken.com/api/) — Market data, OHLC, order book, and trade history for Kraken-listed pairs.
   - **Best for:** Crypto market data from a regulated exchange with fiat pairs.
   - **Free tier:** Public endpoints are free; no key required.
