@@ -217,6 +217,11 @@ APIs for foreign exchange rates, currency conversion, and cryptocurrency market 
 
 ### Cryptocurrency
 
+- [**Arbitron Finance open data**](https://arbitron.finance/data) — Price gaps for 48 coins across 18 crypto exchanges, read from live order books, plus a daily gap index.
+  - **Best for:** Comparing the same coin's price between exchanges and studying cross-exchange spreads.
+  - **Free tier:** Completely free JSON and CSV files; no API key or sign-up.
+  - **Limitations:** Gaps are before trading fees and transfer costs. Daily history starts on 27 December 2026. No WebSocket.
+
 - [**CoinGecko API**](https://docs.coingecko.com/reference/introduction) — Comprehensive crypto data: prices, market cap, volume, exchanges, and DeFi metrics for 10,000+ coins.
   - **Best for:** Broad crypto market data and portfolio tracking.
   - **Free tier:** ~30 calls/minute (Demo plan with free API key); historical data included.
