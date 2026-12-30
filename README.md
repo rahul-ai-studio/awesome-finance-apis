@@ -215,6 +215,11 @@ APIs for foreign exchange rates, currency conversion, and cryptocurrency market 
   - **Free tier:** 300 requests/month.
   - **Limitations:** Low free-tier volume. Some historical endpoints require paid access.
 
+- [**LocalExchangeRates API**](https://localexchangerates.com/developers/) — Free, no-auth, CORS-enabled JSON API for live physical cash banknote buy/sell exchange rates across 322 cities in 90+ countries, 160+ mid-market FX pairs, and monthly airport markup data.
+  - **Best for:** Travel fintech apps, street-level cash spread comparison, and airport-vs-downtown FX analytics.
+  - **Free tier:** Completely free, no API key required, OpenAPI 3.1 spec included (`https://localexchangerates.com/openapi.json`).
+  - **Limitations:** Cash dealer rates update twice daily; intended for retail/travel FX comparison rather than low-latency institutional trading.
+
 ### Cryptocurrency
 
 - [**CoinGecko API**](https://docs.coingecko.com/reference/introduction) — Comprehensive crypto data: prices, market cap, volume, exchanges, and DeFi metrics for 10,000+ coins.
